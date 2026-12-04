@@ -7,8 +7,13 @@ setelah run_integration.py dan borrow_vitamin_a.py.
 
 Urutan sumber nilai (yang pertama tersedia dipakai)
 ---------------------------------------------------
-1. USDA_direct_high     nilai pangan USDA tertaut, skor kemiripan >= 0,65.
-2. USDA_direct_medium   sama, skor >= 0,40 (tinjau manual).
+1. USDA_identical       nilai pangan USDA tertaut yang oleh kedua ahli gizi
+                        dinilai identik.
+2. USDA_similar         sama, tautan dinilai mirip dengan perbedaan hanya
+                        jenis/varietas/spesies (expert_validation_pairs.csv;
+                        aturan di src/integration/expert_validation.py).
+                        Tautan lain (mirip karena olah/bentuk/resep, berbeda,
+                        tidak dapat dinilai) tidak dipakai.
                         Nilai pinjaman disetarakan kadar airnya sesuai Pedoman
                         TKPI (Kemenkes RI 2017, bagian 2.3): bila selisih kadar
                         air relatif > 10%, nilai dihitung atas dasar berat
@@ -32,7 +37,9 @@ Keluaran
 - borrowed_values_documentation.csv: satu baris per pangan yang meminjam nilai
   USDA: nama kedua pangan, kadar air/lemak/protein keduanya, selisih kadar air,
   faktor dan sumber rujukan (dokumentasi Bab III Pedoman TKPI).
-- reports/usda_nutrients_review.md: jumlah per sumber dan akurasi model.
+- reports/usda_nutrients_review.md: jumlah per sumber, akurasi model, dan
+  sensitivitas aturan ketat (hanya identik): selisih nilai USDA_similar
+  terhadap prediksi model.
 
 Cara pakai
 ----------
@@ -55,6 +62,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from config.imputation_settings import RANDOM_SEED
 from src.imputation.borrowing import MOISTURE_THRESHOLD_PCT, moisture_adjustment
+from src.integration.expert_validation import SOURCE_LABEL, validated_links
 from src.schema.nutrition_schema import USDA_NUTRIENT_FIELDS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -104,8 +112,8 @@ assert sorted(TARGET_IDS.values()) == sorted(USDA_NUTRIENT_FIELDS)
 FEATURES = list(FEATURE_IDS.values())
 
 SOURCES = {
-    "TKPI": PROCESSED / "tkpi_usda_links.csv",
-    "MyFCD": PROCESSED / "myfcd_usda_links.csv",
+    "TKPI-USDA": PROCESSED / "tkpi_usda_links.csv",
+    "MyFCD-USDA": PROCESSED / "myfcd_usda_links.csv",
 }
 
 
@@ -140,16 +148,15 @@ def fit_models(usda: pd.DataFrame, seed: int) -> tuple[dict[str, RandomForestReg
     return models, pd.DataFrame(metrics)
 
 
-def best_links(path: Path) -> pd.DataFrame:
-    links = pd.read_csv(path)
-    links = links[links["confidence"].isin(["HIGH", "MEDIUM"])]
+def best_links(path: Path, sheet: str) -> pd.DataFrame:
+    links = validated_links(pd.read_csv(path), sheet)
     return links.sort_values("similarity_score", ascending=False).drop_duplicates("source_food_id").set_index("source_food_id")
 
 
 def resolve(repository: pd.DataFrame, usda: pd.DataFrame, models: dict[str, RandomForestRegressor]) -> pd.DataFrame:
     features = repository.reindex(columns=FEATURES)
     predictions = {target: model.predict(features) for target, model in models.items()}
-    links = pd.concat([best_links(path) for path in SOURCES.values()])
+    links = pd.concat([best_links(path, sheet) for sheet, path in SOURCES.items()])
 
     records = []
     for i, row in enumerate(repository.itertuples(index=False)):
@@ -161,7 +168,7 @@ def resolve(repository: pd.DataFrame, usda: pd.DataFrame, models: dict[str, Rand
         for target in USDA_NUTRIENT_FIELDS:
             usda_value = usda.at[link["usda_fdc_id"], target] if linked else np.nan
             if pd.notna(usda_value):
-                value, source = float(usda_value) * factor, f"USDA_direct_{link['confidence'].lower()}"
+                value, source = float(usda_value) * factor, SOURCE_LABEL[link["borrow_rule"]]
                 moisture = {"usda_value": round(float(usda_value), 4), "water_diff_pct": diff, "moisture_factor": factor, "moisture_rule": rule}
             else:
                 value, source = float(predictions[target][i]), "USDA_model"
@@ -173,9 +180,11 @@ def resolve(repository: pd.DataFrame, usda: pd.DataFrame, models: dict[str, Rand
                     "nutrient": target,
                     "value": round(value, 4),
                     "value_source": source,
+                    "model_value": round(float(predictions[target][i]), 4),
                     "usda_fdc_id": None if link is None else int(link["usda_fdc_id"]),
                     "usda_food_name": None if link is None else link["usda_food_name"],
                     "similarity_score": None if link is None else float(link["similarity_score"]),
+                    "expert_class": None if link is None else link["expert_class"],
                     **moisture,
                 }
             )
@@ -186,8 +195,8 @@ DOCUMENTED = ["water_g", "fat_g", "protein_g"]
 
 
 def documentation(repository: pd.DataFrame, usda: pd.DataFrame, usda_names: pd.Series) -> pd.DataFrame:
-    """One row per food with a HIGH/MEDIUM USDA link (Pedoman TKPI, Bab III)."""
-    links = pd.concat([best_links(path) for path in SOURCES.values()])
+    """One row per food with an expert-validated USDA link (Pedoman TKPI, Bab III)."""
+    links = pd.concat([best_links(path, sheet) for sheet, path in SOURCES.items()])
     rows = []
     for row in repository.itertuples(index=False):
         if row.food_id not in links.index or links.at[row.food_id, "usda_fdc_id"] not in usda.index:
@@ -205,6 +214,7 @@ def documentation(repository: pd.DataFrame, usda: pd.DataFrame, usda_names: pd.S
             "usda_category": link.get("usda_category"),
             "similarity_score": float(link["similarity_score"]),
             "confidence": link["confidence"],
+            "expert_class": link["expert_class"],
         }
         for column in DOCUMENTED:
             record[f"{column}_food"] = getattr(row, column)
@@ -241,7 +251,34 @@ def write_review(provenance: pd.DataFrame, metrics: pd.DataFrame) -> None:
     ]
     for row in metrics.itertuples(index=False):
         lines.append(f"| {row.nutrient} | {row.n_train} | {row.cv_r2:.3f} | {row.cv_nrmse:.3f} | {row.cv_spearman:.3f} |")
-    direct = provenance[provenance["value_source"].str.startswith("USDA_direct")].drop_duplicates("food_id")
+    borrowed = provenance[provenance["value_source"].isin(SOURCE_LABEL.values())]
+    similar = borrowed[borrowed["value_source"] == SOURCE_LABEL["similar_variety"]]
+    lines += [
+        "",
+        "## Sensitivitas: aturan ketat (hanya pasangan identik yang dipinjam)",
+        "",
+        "Dengan aturan ketat, sel `USDA_similar` diganti prediksi model (`USDA_model`). Tabel membandingkan nilai "
+        "pinjaman mirip-varietas dengan prediksi model untuk sel yang sama. Rasio = pinjaman / model.",
+        "",
+        "| Nutrisi | Sel USDA_similar | Median |selisih| | Median rasio | Sel dengan rasio < 0,5 atau > 2 | Spearman |",
+        "|---|---|---|---|---|---|",
+    ]
+    for nutrient, part in similar.groupby("nutrient"):
+        ratio = part["value"] / part["model_value"].where(part["model_value"] > 0)
+        far = int(((ratio < 0.5) | (ratio > 2)).sum())
+        rho = part["value"].corr(part["model_value"], method="spearman") if len(part) > 2 else float("nan")
+        lines.append(f"| {nutrient} | {len(part)} | {(part['value'] - part['model_value']).abs().median():.3g} | "
+                     f"{ratio.median():.2f} | {far} | {rho:.2f} |")
+    share = provenance["value_source"].value_counts()
+    total = len(provenance)
+    lines += [
+        "",
+        f"Porsi sel: aturan bertingkat (dipakai) {100 * len(borrowed) / total:.1f}% dipinjam, "
+        f"{100 * share.get('USDA_model', 0) / total:.1f}% model; aturan ketat "
+        f"{100 * share.get(SOURCE_LABEL['identical'], 0) / total:.1f}% dipinjam, "
+        f"{100 * (share.get('USDA_model', 0) + len(similar)) / total:.1f}% model.",
+    ]
+    direct = borrowed.drop_duplicates("food_id")
     lines += [
         "",
         "## Penyetaraan kadar air nilai pinjaman (Pedoman TKPI, Kemenkes RI 2017)",

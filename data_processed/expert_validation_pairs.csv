@@ -1,0 +1,248 @@
+sheet,pair_id,left_id,left_name,right_id,right_name,class_A,difference_A,confidence_A,note_A,class_B,difference_B,confidence_B,note_B,agree,consensus_class,confidence_mean,borrow_rule
+MyFCD-USDA,MU-001,myfcd_0001,"BISCUIT, COCONUT",171867,"Cookies, Marie biscuit",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-002,myfcd_0003,"BISCUIT, MARIE",171867,"Cookies, Marie biscuit",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-003,myfcd_0006,"BREAD, RAISIN (ROTI KISMIS)",172680,"Bread, raisin, enriched",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-004,myfcd_0077,BUTTER (MENTEGA KURANG MASIN),173410,"Butter, salted",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-005,myfcd_0010,"Bun, potato (Ban kentang)",167943,"Bread, potato",mirip,resep/komposisi campuran,5.0,,mirip,resep/komposisi campuran,5.0,,True,mirip,5.0,none
+MyFCD-USDA,MU-006,myfcd_0225,"CABBAGE, FRIED (KOBIS GORENG)",169975,"Cabbage, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-007,myfcd_0170,"CAKE, CHEESE (KEK KEJU)",172699,"Cake, coffeecake, cheese",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-008,myfcd_0158,"CAKE, SPONGE (KEK SPAN)",172706,"Cake, sponge, commercially prepared",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-009,myfcd_0125,CANNED COFFEE,174133,"Beverages, coffee, instant, decaffeinated, powder",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-010,myfcd_0031,CAROB FLOUR (TEPUNG KACANG KUDA),173755,Carob flour,berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+MyFCD-USDA,MU-011,myfcd_0016,"CEREAL, BREAKFAST, CHOCOLATE FLAVOURED",174096,"Cookies, chocolate, made with rice cereal",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+MyFCD-USDA,MU-012,myfcd_0019,"CEREAL, BREAKFAST, OAT/MULTIGRAIN",171838,"Crackers, multigrain",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-013,myfcd_0079,"CHEESE, BLUE (KEJU, BIRU)",172175,"Cheese, blue",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+MyFCD-USDA,MU-014,myfcd_0080,"CHEESE, BRIE (KEJU, BRIE)",172177,"Cheese, brie",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-015,myfcd_0081,"CHEESE, CAMEMBERT (KEJU, CAMEMBERT)",172178,"Cheese, camembert",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-016,myfcd_0082,"CHEESE, CHEDDAR, REDUCED FAT (KEJU CHEDDAR, KURANG LEMAK)",171295,"Cheese, cheddar, nonfat or fat free",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-017,myfcd_0084,"CHEESE, COLBY (KEJU, COLBY)",173416,"Cheese, colby",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-018,myfcd_0086,"CHEESE, PARMESAN (KEJU PARMESAN)",170848,"Cheese, parmesan, hard",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-019,myfcd_0087,"CHEESE, RICOTTA (KEJU, RICOTTA)",170851,"Cheese, ricotta, whole milk",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-020,myfcd_0012,"COOKIES, PEANUT",174964,"Cookies, peanut butter, prepared from recipe",mirip,resep/komposisi campuran,5.0,,mirip,resep/komposisi campuran,5.0,,True,mirip,5.0,none
+MyFCD-USDA,MU-021,myfcd_0089,CREAM CHEESE (KRIM KEJU),173418,"Cheese, cream",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-022,myfcd_0117,ENERGY DRINK,174108,"Beverages,  Energy drink, Citrus",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+MyFCD-USDA,MU-023,myfcd_0104,"FISH OIL, COD LIVER OIL (MINYAK IKAN KOD)",173577,"Fish oil, cod liver",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-024,myfcd_0132,"FRUIT DRINK, ORANGE",169044,"Beverages, Orange juice drink",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+MyFCD-USDA,MU-025,myfcd_0131,"FRUIT JUICE DRINK, ORANGE",169044,"Beverages, Orange juice drink",tidak dapat dinilai,,4.0,,tidak dapat dinilai,,4.0,,True,tidak dapat dinilai,4.0,none
+MyFCD-USDA,MU-026,myfcd_0120,FRUIT JUICE ORANGE,169044,"Beverages, Orange juice drink",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+MyFCD-USDA,MU-027,myfcd_0133,"FRUIT JUICE, FRESH, ORANGE",169044,"Beverages, Orange juice drink",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+MyFCD-USDA,MU-028,myfcd_0060,HONEY,169640,Honey,mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+MyFCD-USDA,MU-029,myfcd_0116,"HOT CHOCOLATE, INSTANT PREMIX (WITH SUGAR, COCOA POWDER, CREAMER)",171887,"Cocoa mix, NESTLE, Rich Chocolate Hot Cocoa Mix",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+MyFCD-USDA,MU-030,myfcd_0100,"ICE-CREAM, VANILLA",172229,"Ice cream sandwich, made with light ice cream, vanilla",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-031,myfcd_0067,"JAM, ORANGE MARMALADE",168819,"Marmalade, orange",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-032,myfcd_0126,"MILK, MALTED (CHOCOLATE FLAVOUR)",174867,"Beverages, Malted drink mix, chocolate, powder, prepared with whole milk",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-033,myfcd_0094,"MILK, SWEETENED, CONDENSED",171275,"Milk, canned, condensed, sweetened",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-034,myfcd_0097,"MILK, UHT, LOW FAT",169079,"Cheese, cream, low fat",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-035,myfcd_0013,"MUFFIN, CHOCOLATE",175078,"Artificial Blueberry Muffin Mix, dry",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-036,myfcd_0109,"OIL, CANOLA (MINYAK CANOLA)",172336,"Oil, canola",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-037,myfcd_0110,"OIL, COCONUT (MINYAK KELAPA)",171412,"Oil, coconut",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+MyFCD-USDA,MU-038,myfcd_0174,"PASTRY, DANISH",172754,"Danish pastry, cheese",berbeda,resep/komposisi campuran,4.0,,berbeda,resep/komposisi campuran,4.0,,True,berbeda,4.0,none
+MyFCD-USDA,MU-039,myfcd_0175,"PASTRY, PUFF, APPLE FILLING",172790,"Puff pastry, frozen, ready-to-bake",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-040,myfcd_0176,"PASTRY, PUFF, CHOCOLATE FILLING",172790,"Puff pastry, frozen, ready-to-bake",berbeda,resep/komposisi campuran,4.0,,berbeda,resep/komposisi campuran,4.0,,True,berbeda,4.0,none
+MyFCD-USDA,MU-041,myfcd_0143,PLUM SAUCE (SOS PLUM),172879,"Sauce, plum, ready-to-serve",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-042,myfcd_0044,POMEGRANATE (DELIMA),167787,"Pomegranate juice, bottled",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-043,myfcd_0113,"SAUCE, THOUSAND ISLAND",171402,"Salad dressing, thousand island, commercial, regular",identik,,4.0,,identik,,4.0,,True,identik,4.0,identical
+MyFCD-USDA,MU-044,myfcd_0228,"SPINACH, (BAYAM MASAK AIR)",168462,"Spinach, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-045,myfcd_0128,"TEA MIX, INSTANT",173230,"Beverages, tea, instant, unsweetened, powder",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+MyFCD-USDA,MU-046,myfcd_0122,"TEA, GREEN, WITH ADDED SUGAR",174824,"Beverages, chocolate powder, no sugar added",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-047,myfcd_0144,VANILLA WAFER (WAFER VANILLA),173471,Vanilla extract,berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-048,myfcd_0102,"YOGURT, FLAVOURED (STRAWBERRY, ETC)",170901,"Yogurt, Greek, strawberry, nonfat",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+MyFCD-USDA,MU-049,myfcd_0099,"YOGURT, LOW FAT, NATURAL",170888,"Yogurt, vanilla, low fat.",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-MyFCD,TM-001,tkpi_1109,"Asam arang coklat, segar",myfcd_0134,CHOCOLATE (COKLAT BERTIH),tidak dapat dinilai,,5.0,,tidak dapat dinilai,,5.0,,True,tidak dapat dinilai,5.0,none
+TKPI-MyFCD,TM-002,tkpi_0742,"Ayam, daging, segar (Chicken, meat, fresh)",myfcd_0072,"CHICKEN, SAUSAGE (SOSEJ DAGING AYAM)",berbeda,cara olah/pemasakan,4.0,,berbeda,cara olah/pemasakan,4.0,,True,berbeda,4.0,none
+TKPI-MyFCD,TM-003,tkpi_1116,"Bawang putih, segar (Garlic)",myfcd_0141,"CHOCOLATE, WHITE (COKLAT PUTIH)",berbeda,lainnya (tulis di catatan),5.0,berbeda pangan antara bawang dan coklat putih,berbeda,lainnya (tulis di catatan),5.0,berbeda pangan antara bawang dan coklat putih,True,berbeda,5.0,none
+TKPI-MyFCD,TM-004,tkpi_0550,"Bayam ,rebus",myfcd_0228,"SPINACH, (BAYAM MASAK AIR)",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-MyFCD,TM-005,tkpi_0391,"Bayam merah, segar (Spinach, red, fresh)",myfcd_0228,"SPINACH, (BAYAM MASAK AIR)",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-MyFCD,TM-006,tkpi_0390,"Bayam, segar (Spinach, fresh)",myfcd_0228,"SPINACH, (BAYAM MASAK AIR)",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-MyFCD,TM-007,tkpi_0945,"Belut, goreng (Asian swamp eel, fresh)",myfcd_0075,"Eeel, swamp, raw (Belut)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-008,tkpi_0860,"Belut, segar (Asian swamp eel, fresh)",myfcd_0075,"Eeel, swamp, raw (Belut)",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-MyFCD,TM-009,tkpi_0140,"Bengkuang, segar (Yam bean, fresh)",myfcd_0168,"DESSERT, MOON CAKES RED BEAN",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-010,tkpi_0004,"Beras hitam, mentah (Rice, raw)",myfcd_0208,"RICE, BRIYANI (RICE ONLY) (BASMATHI RICE)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-011,tkpi_0005,"Beras jagung kuning, kering, mentah (Corn, yellow",myfcd_0191,"DESSERT, CORN IN SWEETENED COCONUT MILK (BUBUR JAGUNG)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-012,tkpi_0007,"Beras ketan hitam tumbuk, mentah (Glutinous rice, black, husk,raw)",myfcd_0192,"DESSERT, BLACK GLUTINOUS RICE PORRIDGE (BUBUR PULUT HITAM)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-013,tkpi_0621,"Buah Naga Merah, segar",myfcd_0040,"DRAGON FRUIT, RED (BUAH NAGA, ISI MERAH)",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-MyFCD,TM-014,tkpi_0622,"Buah Naga Putih, segar",myfcd_0041,"DRAGON FRUIT, WHITE (BUAH NAGA, ISI PUTIH)",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-MyFCD,TM-015,tkpi_0191,Bubur sagu,myfcd_0193,"DESSERT, SAGO PORRIDGE (BUBUR SAGU)",mirip,resep/komposisi campuran,3.0,,mirip,resep/komposisi campuran,3.0,,True,mirip,3.0,none
+TKPI-MyFCD,TM-016,tkpi_0395,"Buncis, segar (Green bean, fresh)",myfcd_0036,"CAPSICUM, GREEN (LADA BENGALA, HIJAU)",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+TKPI-MyFCD,TM-017,tkpi_0062,Cake tape,myfcd_0171,"CAKE, CHOCOLATE (KEK COKLAT)",berbeda,resep/komposisi campuran,,,berbeda,resep/komposisi campuran,,,True,berbeda,,none
+TKPI-MyFCD,TM-018,tkpi_0426,"Daun kubis, segar (Cabbage, fresh)",myfcd_0225,"CABBAGE, FRIED (KOBIS GORENG)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-019,tkpi_0462,"Daun ubi putih, segar (Sweet potato, whitish, leaf, fresh)",myfcd_0230,"TRADITIONAL MALAYSIAN KUIH, SWEET FERMENTED TAPIOCA (TAPAI UBI KAYU)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-020,tkpi_1062,Es krim,myfcd_0089,CREAM CHEESE (KRIM KEJU),berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-021,tkpi_1096,Gula kelapa,myfcd_0068,GRAPE FLAVOURED CANDY (GULA-GULA PERISA ANGGUR),berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-022,tkpi_1097,Gula putih (Sugar cane),myfcd_0069,"SUGAR, ICING (GULA ISING)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-023,tkpi_1005,"Gulai asam keueung, masakan",myfcd_0224,"STINGRAY, COOKED IN TAMARIND (IKAN PARI MASAK ASAM PEDAS)",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-024,tkpi_0912,"Ikan patin, segar (Striped catfish, fresh)",myfcd_0220,"CATFISH, FRIED IN CHILLI (IKAN KELI GORENG BERLADA)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-025,tkpi_0985,"Ikan teri, kering, mentah (Anchovy)",myfcd_0219,"ANCHOVY, DRIED, FRIED IN CHILLI (IKAN BILIS SAMBAL)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-026,tkpi_0467,"Jagung muda / semi, segar (Baby corn, fresh)",myfcd_0035,BABY CORN (JAGUNG SAYUR),identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-MyFCD,TM-027,tkpi_1098,"Jam, selai (Jam)",myfcd_0067,"JAM, ORANGE MARMALADE",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-028,tkpi_0259,"Kacang hitam, kering (Black turtle bean, raw)",myfcd_0030,BLACK EYE BEAN (KACANG MATA HITAM),mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-MyFCD,TM-029,tkpi_0262,"Kacang kedelai, segar (Soya bean, fresh)",myfcd_0032,"SAUCE, SOYA, DARK",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-030,tkpi_0267,"Kacang mentega, kering (Peanut butter fruit, fresh)",myfcd_0034,PEANUT BUTTER CHOCOLATE STRIPES,berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-031,tkpi_0562,"Kangkung, rebus",myfcd_0229,"SWAMP CABBAGE, FRIED WITH BELACAN (KANGKUNG GORENG BELACAN)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-032,tkpi_1064,Keju,myfcd_0089,CREAM CHEESE (KRIM KEJU),berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-033,tkpi_0332,Keju kacang tanah (peanut butter),myfcd_0034,PEANUT BUTTER CHOCOLATE STRIPES,mirip,resep/komposisi campuran,5.0,,mirip,resep/komposisi campuran,5.0,,True,mirip,5.0,none
+TKPI-MyFCD,TM-034,tkpi_1127,Kemiri (Candle nut),myfcd_0136,"CHOCOLATE, CASHEW NUT (COKLAT KACANG GAJUS)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-035,tkpi_0149,"Kentang hitam, segar (Madagascar potato, fresh)",myfcd_0010,"Bun, potato (Ban kentang)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-036,tkpi_0932,"Kepiting, segar (Crab, fresh)",myfcd_0222,"CRAB, IN COCONUT MILK (KETAM MASAK LEMAK CILI API)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-037,tkpi_0988,"Kerang, asap, mentah",myfcd_0221,"COCKLES, BOILED (KERANG REBUS)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-038,tkpi_0989,"Kerang, dendeng, mentah",myfcd_0221,"COCKLES, BOILED (KERANG REBUS)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-039,tkpi_0933,"Kerang, segar",myfcd_0221,"COCKLES, BOILED (KERANG REBUS)",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-040,tkpi_0090,Kue kelapa,myfcd_0008,"Bun, coconut (Ban kelapa)",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-041,tkpi_0504,"Labu kuning, segar (Pumpkin, fresh)",myfcd_0038,"CAPSICUM, YELLOW (LADA BENGALA, KUNING)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-042,tkpi_0099,Lapis legit,myfcd_0173,"DESSERT, LAYER CAKE (KEK LAPIS SARAWAK)",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-043,tkpi_1100,Madu (Honey),myfcd_0060,HONEY,identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-MyFCD,TM-044,tkpi_1088,Mentega (Margarine),myfcd_0114,SOFT MARGARINE (MARJERIN LEMBUT),mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-MyFCD,TM-045,tkpi_0106,Mie ayam,myfcd_0187,Cakar Ayam,berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-046,tkpi_1079,"Minyak hiu, hati (shark, fish, liver, oil)",myfcd_0104,"FISH OIL, COD LIVER OIL (MINYAK IKAN KOD)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-047,tkpi_1080,"Minyak ikan (Fish, oil)",myfcd_0104,"FISH OIL, COD LIVER OIL (MINYAK IKAN KOD)",mirip,jenis/varietas/spesies,4.0,,identik,,5.0,,False,mirip,4.5,similar_variety
+TKPI-MyFCD,TM-048,tkpi_1083,Minyak kelapa (Coconut oil),myfcd_0110,"OIL, COCONUT (MINYAK KELAPA)",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-MyFCD,TM-049,tkpi_1084,Minyak kelapa sawit (Palm oil),myfcd_0110,"OIL, COCONUT (MINYAK KELAPA)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-050,tkpi_0022,Nasi,myfcd_0213,NASI ARAB SET MANDY (AYAM),berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-051,tkpi_0026,Nasi beras merah,myfcd_0011,"Bun, red beans (Ban kacang merah)",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-052,tkpi_0833,"Rendang sapi, masakan",myfcd_0215,BEEF RENDANG (RENDANG DAGING LEMBU),mirip,resep/komposisi campuran,5.0,,mirip,resep/komposisi campuran,5.0,,True,mirip,5.0,none
+TKPI-MyFCD,TM-053,tkpi_0124,Roti boong,myfcd_0169,ROTI JALA,mirip,resep/komposisi campuran,4.0,,mirip,resep/komposisi campuran,4.0,,True,mirip,4.0,none
+TKPI-MyFCD,TM-054,tkpi_0045,Roti putih,myfcd_0169,ROTI JALA,berbeda,resep/komposisi campuran,4.0,,berbeda,resep/komposisi campuran,4.0,,True,berbeda,4.0,none
+TKPI-MyFCD,TM-055,tkpi_0154,"Sagu aren, segar (Sugar palm, fresh)",myfcd_0182,"TRADITIONAL MALAYSIAN KUIH, GLUTINOUS RICE FLOUR AND COCONUT MILK BASED, BOILED PALM SUGAR TOFFEE-LIKE SWEET (DODOL)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-056,tkpi_0156,Sagu lempeng (Sago palm),myfcd_0022,"Flour, sago (Tepung sagu)",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-057,tkpi_0227,Sagu manis,myfcd_0166,CARA MANIS,berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-058,tkpi_0761,"Sapi, daging, gemuk, segar (Beef, high fat, fresh)",myfcd_0216,"BEEF, FLOSS (SERUNDING DAGING)",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-059,tkpi_1039,"Telur ayam ras, segar (Domestic chicken, egg, fresh)",myfcd_0074,"HEN EGG, OMEGA 3 (TELUR AYAM OMEGA 3)",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-MyFCD,TM-060,tkpi_0382,Tepung kacang kedelai,myfcd_0031,CAROB FLOUR (TEPUNG KACANG KUDA),berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-061,tkpi_1143,"Terasi (Fish, fermented, paste (terasi))",myfcd_0231,ROJAK PASTE,berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-MyFCD,TM-062,tkpi_0163,"Ubi jalar, kuning, segar (Sweet potato, yellowish, fresh)",myfcd_0024,"Sweet potato, red, chips (Kerepek ubi keledek)",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-001,tkpi_0383,"Akar tonjong, segar (Lotus root, fresh)",169250,"Lotus root, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-002,tkpi_0386,"Andewi, segar (Endive, fresh)",168412,"Endive, raw",identik,,5.0,,identik,,,,True,identik,5.0,identical
+TKPI-USDA,TU-003,tkpi_0741,"Angsa, daging, segar (Goose, meat, fresh)",172413,"Goose, domesticated, meat only, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-004,tkpi_0136,"Arrowroot, segar (Arrowroot, fresh)",168490,"Arrowroot, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-005,tkpi_0387,"Bakung, segar (Welsh onion, fresh)",170007,"Onions, welsh, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-006,tkpi_0137,"Batatas gembili, segar (Lesser yam, fresh)",170071,"Yam, raw",mirip,jenis/varietas/spesies,4.0,,mirip,,,,True,mirip,4.0,none
+TKPI-USDA,TU-007,tkpi_1116,"Bawang putih, segar (Garlic)",171325,"Spices, garlic powder",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),4.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),,,True,berbeda,4.0,none
+TKPI-USDA,TU-008,tkpi_0391,"Bayam merah, segar (Spinach, red, fresh)",168462,"Spinach, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-009,tkpi_0390,"Bayam, segar (Spinach, fresh)",168462,"Spinach, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-010,tkpi_1135,Bekasang (Fermented fish),171606,Fish broth,berbeda,resep/komposisi campuran,4.0,,berbeda,resep/komposisi campuran,,,True,berbeda,4.0,none
+TKPI-USDA,TU-011,tkpi_0615,"Belimbing, segar (Starfruit, fresh)",171715,"Carambola, (starfruit), raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-012,tkpi_0140,"Bengkuang, segar (Yam bean, fresh)",170071,"Yam, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-013,tkpi_0005,"Beras jagung kuning, kering, mentah (Corn, yellow",170288,"Corn grain, yellow",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-014,tkpi_0008,"Beras ketan putih tumbuk, mentah (Glutinous rice, white, husk,raw)",169711,"Rice, white, glutinous, unenriched, cooked",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-015,tkpi_0011,"Beras parboiled (Rice, parboiled)",169707,"Rice, white, long-grain, parboiled, enriched, dry",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-016,tkpi_0392,"Bit, segar (Beet, fresh)",170375,"Beet greens, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-017,tkpi_0620,"Buah mentega (Bisbul), segar (Persimmons, japanese, fresh)",169942,"Persimmons, japanese, dried",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-018,tkpi_0623,"Buah negri, segar (Passion-fruit (granadilla), fresh)",169108,"Passion-fruit, (granadilla), purple, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-019,tkpi_0014,"Cantel, mentah (Sorghum, raw)",169716,Sorghum grain,mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-020,tkpi_0629,"Carica papaya, segar (Papaya)",169107,"Papaya nectar, canned",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-021,tkpi_1124,"Cengkeh, kering (Cloves, dried)",171321,"Spices, cloves, ground",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-022,tkpi_1136,Cuka (vinegar),173469,"Vinegar, cider",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-023,tkpi_0407,"Daun gelang, segar (Purslane, leaf, fresh)",169274,"Purslane, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-024,tkpi_0418,"Daun kecipir, segar (Winged bean, leaf, fresh)",170478,"Winged bean leaves, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-025,tkpi_0423,"Daun kesum, segar (Garlic, leaf, fresh)",169230,"Garlic, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-026,tkpi_0426,"Daun kubis, segar (Cabbage, fresh)",169975,"Cabbage, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-027,tkpi_0433,"Daun lobak, segar (Radish, leaf, fresh)",170095,"Radish seeds, sprouted, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-028,tkpi_0434,"Daun lompong talas, segar (Taro, leaf, fresh)",169308,"Taro, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-029,tkpi_1125,"Daun salam,  bubuk (Bay-leaf)",170917,"Spices, bay leaf",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-030,tkpi_0458,"Daun talas, segar (Taro, leaf, fresh)",169308,"Taro, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-031,tkpi_0755,"Domba, ginjal, segar (Kidney, lamb, fresh)",174442,"Lamb, New Zealand, imported, kidney, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-032,tkpi_0632,"Durian, segar (Durian, fresh)",168192,"Durian, raw or frozen",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-033,tkpi_0636,"Erbis, segar (Passion-fruit (granadilla), fresh)",169108,"Passion-fruit, (granadilla), purple, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-034,tkpi_0143,"Gadung, ubi, segar (Asiatic bitter yam, fresh)",170071,"Yam, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-035,tkpi_0145,"Gembili, ubi, segar (Lesser yam, fresh)",170071,"Yam, raw",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-036,tkpi_1097,Gula putih (Sugar cane),167743,"Syrup, Cane",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-037,tkpi_0776,Ham,168223,"Pork, fresh, leg (ham), whole, separable lean and fat, cooked, roasted",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-038,tkpi_0865,"Ikan bambangan, segar (Humphead Snapper, fresh)",173698,"Fish, snapper, mixed species, raw",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-039,tkpi_0866,"Ikan bandeng, segar (Milkfish, raw)",173675,"Fish, milkfish, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-040,tkpi_0951,"Ikan cakalang asap, mentah (Skipjack tuna, fish,smoked, raw)",175156,"Fish, tuna, fresh, skipjack, raw",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-041,tkpi_0952,"Ikan cakalang asin, mentah (Skipjack tuna,fish, salted, raw)",175156,"Fish, tuna, fresh, skipjack, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-042,tkpi_0883,"Ikan ekor kuning, segar (Yellowtail, fish, fresh)",175163,"Fish, yellowtail, mixed species, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-043,tkpi_0957,"Ikan hiu, kering (Shark, fish, dried)",173697,"Fish, shark, mixed species, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-044,tkpi_0887,"Ikan hiu, segar (Fish, shark, fresh)",173697,"Fish, shark, mixed species, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-045,tkpi_0894,"Ikan kawalinya, segar (Indian mackerel, fresh)",168149,"Fish, mackerel, salted",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-046,tkpi_0900,"Ikan lehoma, segar (Indian mackerel, fresh)",168149,"Fish, mackerel, salted",berbeda,cara olah/pemasakan,5.0,,berbeda,cara olah/pemasakan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-047,tkpi_0905,"Ikan mas, segar (Common carp, fresh)",171952,"Fish, carp, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-048,tkpi_0907,"Ikan mujahir, segar (Mozambique tilapia, fresh)",175176,"Fish, tilapia, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-049,tkpi_0985,"Ikan teri, kering, mentah (Anchovy)",174182,"Fish, anchovy, european, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-050,tkpi_0016,"Jagung kuning pipil, kering, mentah (Corn, yellow, raw)",170288,"Corn grain, yellow",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-051,tkpi_1126,"Jahe, segar (Ginger, root)",170926,"Spices, ginger, ground",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-052,tkpi_0021,"Jampang huma, mentah (Ragi millet, raw)",168871,"Millet, cooked",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-053,tkpi_0472,"Jamur tiram, segar (Oyster mushroom)",168580,"Mushrooms, oyster, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-054,tkpi_0020,"Jawawut, mentah (Italian millet, raw)",169702,"Millet, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-055,tkpi_0644,"Jeruk bali, segar (Pummelo, fresh)",167754,"Pummelo, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-056,tkpi_0649,"Jeruk nipis, segar (Lime, fresh)",168156,"Lime juice, raw",mirip,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,mirip,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,mirip,5.0,none
+TKPI-USDA,TU-057,tkpi_0147,"Kaburan, ubi, segar (Lesser yam, fresh)",170071,"Yam, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-058,tkpi_0247,"Kacang belimbing (kecipir), kering (Winged bean, seed, raw)",174283,"Winged beans, mature seeds, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-059,tkpi_0258,"Kacang hijau, kering (Mung bean, raw)",174256,"Mung beans, mature seeds, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-060,tkpi_0259,"Kacang hitam, kering (Black turtle bean, raw)",175186,"Beans, black turtle, mature seeds, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-061,tkpi_0264,"Kacang komak, segar (Hyacinth bean, fresh)",175210,"Hyacinth beans, mature seeds, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-062,tkpi_0269,"Kacang merah tua, kering (Dark red kidney bean, dried)",173744,"Beans, kidney, red, mature seeds, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-063,tkpi_0273,"Kacang panjang, biji, kering (Yardlong bean, seeded, dried)",174281,"Yardlong beans, mature seeds, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-064,tkpi_0756,"Kambing, daging, segar (Goat, meat, fresh)",175303,"Game meat, goat, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-065,tkpi_0486,"Kecipir muda, segar (Winged bean, fresh)",170478,"Winged bean leaves, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-066,tkpi_0757,"Kelinci, daging, segar (Rabbit, meat, fresh)",174347,"Game meat, rabbit, wild, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-067,tkpi_0148,"Kentang, segar (Yam, fresh)",170071,"Yam, raw",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-068,tkpi_0931,"Keong, segar (Snail, fresh)",167744,"Mollusks, snail, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-069,tkpi_0758,"Kerbau, daging, segar (Buffalo, meat, fresh)",175299,"Game meat, buffalo, water, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-070,tkpi_0657,"Kesemek, segar (Persimmons, fresh)",169942,"Persimmons, japanese, dried",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-071,tkpi_0151,"Ketela pohon/ singkong, segar (Cassava, fresh)",169985,"Cassava, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-072,tkpi_1128,"Ketumbar, kering (Coriander, seed)",170922,"Spices, coriander seed",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-073,tkpi_0934,"Kodok, segar (Frog, fresh)",168148,"Frog legs, raw",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-USDA,TU-074,tkpi_0283,"Komak polong, segar (Hyacinth bean)",175210,"Hyacinth beans, mature seeds, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-075,tkpi_0494,"Komak, segar (Hyacinth bean, fresh)",169234,"Hyacinth-beans, immature seeds, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-076,tkpi_1099,"Kopi bubuk instant (Coffee, instant)",168779,"Puddings, chocolate, dry mix, instant",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-077,tkpi_0499,"Kucai, segar (Chinese chives, fresh)",169994,"Chives, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-078,tkpi_0759,"Kuda, daging, segar (Horse, meat, fresh)",175087,"Game meat, horse, cooked, roasted",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-079,tkpi_1130,"Kunyit, segar (Turmeric)",172231,"Spices, turmeric, ground",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-080,tkpi_0504,"Labu kuning, segar (Pumpkin, fresh)",168448,"Pumpkin, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-081,tkpi_0506,"Labu waluh, segar (Pumpkin, fresh)",168448,"Pumpkin, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-082,tkpi_1075,"Lemak babi  (lard) (pork, fat, lord)",171401,Lard,identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-USDA,TU-083,tkpi_1076,"Lemak babi (bacon) (pork, fat, bacon)",167704,"Salad dressing, bacon and tomato",berbeda,cara olah/pemasakan,4.0,,berbeda,cara olah/pemasakan,4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-084,tkpi_0661,"Lemon, segar (Lemon, fresh)",167747,"Lemon juice, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-085,tkpi_0727,Lempog durian,168192,"Durian, raw or frozen",berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-086,tkpi_0508,"Lobak, segar (Turnip, fresh)",170061,"Turnip greens, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-087,tkpi_1100,Madu (Honey),169640,Honey,mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-088,tkpi_0663,"Mangga, segar (Mango, fresh)",169091,"Mango, dried, sweetened",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-089,tkpi_0673,"Manggis, segar (Mangosteen, fresh)",169090,"Mangosteen, canned, syrup pack",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),4.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-090,tkpi_0676,"Melon, segar",169912,"Melon balls, frozen",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-091,tkpi_1086,Minyak Zaitun (Olive oil),171413,"Oil, olive, salad or cooking",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-USDA,TU-092,tkpi_1079,"Minyak hiu, hati (shark, fish, liver, oil)",173577,"Fish oil, cod liver",mirip,jenis/varietas/spesies,4.0,,identik,,5.0,,False,mirip,4.5,similar_variety
+TKPI-USDA,TU-093,tkpi_1083,Minyak kelapa (Coconut oil),171412,"Oil, coconut",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-094,tkpi_1084,Minyak kelapa sawit (Palm oil),171015,"Oil, palm",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-USDA,TU-095,tkpi_1085,Minyak wijen (Sesame oil),171016,"Oil, sesame, salad or cooking",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-096,tkpi_1132,"Pala, biji, kering (Nutmeg)",171326,"Spices, nutmeg, ground",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-097,tkpi_0682,"Pepaya, segar (Papaya, fresh)",169107,"Papaya nectar, canned",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-098,tkpi_0517,"Peterseli, segar (Parsley, fresh)",170416,"Parsley, fresh",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-099,tkpi_0705,"Rambutan binjai, segar (Rambutan)",168167,"Rambutan, canned, syrup pack",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-100,tkpi_0706,"Rambutan, segar (Rambutan)",168167,"Rambutan, canned, syrup pack",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-101,tkpi_0155,"Sagu kasbi segar (Cassava  starch, fresh)",169985,"Cassava, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),4.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-102,tkpi_0157,"Sagu singkong, kering (Cassava, starch, dried)",169985,"Cassava, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-103,tkpi_0760,"Sapi, babat, segar (Tripe, fresh)",170599,"Beef, variety meats and by-products, tripe, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-104,tkpi_0766,"Sapi, ginjal, segar (Kidney, beef, fresh)",174442,"Lamb, New Zealand, imported, kidney, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-105,tkpi_0767,"Sapi, keleponan, segar (Tripe, beef, fresh)",170599,"Beef, variety meats and by-products, tripe, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-106,tkpi_0768,"Sapi, liver, segar (Liver, beef, fresh)",169451,"Beef, variety meats and by-products, liver, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-107,tkpi_0769,"Sapi, otak, segar (Brain, beef, fresh)",168622,"Beef, variety meats and by-products, brain, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-108,tkpi_0524,"Sawi putih / pecai, segar (Pak choi, fresh)",170390,"Cabbage, chinese (pak-choi), raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-109,tkpi_0523,"Sawi, segar (Chinese mustard, fresh)",169256,"Mustard greens, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-110,tkpi_0711,"Sawo duren, segar (Sapodilla, fresh)",167759,"Sapodilla, raw",berbeda,jenis/varietas/spesies,4.0,,berbeda,jenis/varietas/spesies,4.0,,True,berbeda,4.0,none
+TKPI-USDA,TU-111,tkpi_0712,"Sawo kecik, segar (Sapodilla, fresh)",167759,"Sapodilla, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-112,tkpi_0528,"Selada air, segar (Watercress, fresh)",170068,"Watercress, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-113,tkpi_0527,"Selada, segar (Lettuce)",169249,"Lettuce, green leaf, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-114,tkpi_0529,"Seledri, segar (Celery, fresh)",169988,"Celery, raw",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-115,tkpi_0158,"Sente, talas, segar (Giant taro, fresh)",169308,"Taro, raw",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-116,tkpi_0715,"Sirsak, segar (Soursop, fresh)",167761,"Soursop, raw",identik,,5.0,,identik,,5.0,,True,identik,5.0,identical
+TKPI-USDA,TU-117,tkpi_1104,Sirup (syrup),167953,Fruit syrup,berbeda,resep/komposisi campuran,5.0,,berbeda,resep/komposisi campuran,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-118,tkpi_0127,Spaghetti,168911,"Spaghetti, spinach, dry",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-119,tkpi_0718,"Sukun muda, segar (Breadfruit, young, fresh)",171714,"Breadfruit, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-120,tkpi_0719,"Sukun tua, segar (Breadfruit, fresh)",171714,"Breadfruit, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-121,tkpi_1071,"Susu skim, segar",170887,"Yogurt, plain, skim milk",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-122,tkpi_0159,"Suweg, talas, segar (Elephant yam)",170071,"Yam, raw",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-123,tkpi_1045,"Telur bebek tambak, segar (Domestic duck, egg, fresh)",172189,"Egg, duck, whole, fresh, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-124,tkpi_1050,"Telur bebek, asin, mentah (Duck, egg, salted, raw)",172189,"Egg, duck, whole, fresh, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-125,tkpi_1043,"Telur bebek, bagian kuning, segar (Duck, egg, yolk, fresh)",172189,"Egg, duck, whole, fresh, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-126,tkpi_1044,"Telur bebek, bagian putih, segar (Duck, egg, white, fresh)",172189,"Egg, duck, whole, fresh, raw",berbeda,bagian pangan,5.0,,berbeda,bagian pangan,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-127,tkpi_1048,"Telur burung puyuh, segar (Quail, egg, fress)",172191,"Egg, quail, whole, fresh, raw",mirip,jenis/varietas/spesies,4.0,,mirip,jenis/varietas/spesies,4.0,,True,mirip,4.0,similar_variety
+TKPI-USDA,TU-128,tkpi_0232,Tepung Arrowroot,168490,"Arrowroot, raw",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-129,tkpi_0536,"Terong, segar (Eggplant, fresh)",169228,"Eggplant, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-130,tkpi_0541,"Terung panjang (Eggplant, fresh)",169228,"Eggplant, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-131,tkpi_0542,"Tomat, air (sari), segar (Tomato, juice, fresh)",170458,"Tomato juice, canned, with salt added",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-132,tkpi_0164,"Ubi jalar manis, segar (Cassava starch, fresh)",169985,"Cassava, raw",berbeda,jenis/varietas/spesies,5.0,,berbeda,jenis/varietas/spesies,5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-133,tkpi_0163,"Ubi jalar, kuning, segar (Sweet potato, yellowish, fresh)",170542,"Sweet potato, frozen, cooked, baked, with salt",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none
+TKPI-USDA,TU-134,tkpi_0943,"Udang, segar (Shrimp, fresh)",175179,"Crustaceans, shrimp, raw",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-135,tkpi_0296,"Wijen, kering (Sesame seed)",170150,"Seeds, sesame seeds, whole, dried",mirip,jenis/varietas/spesies,5.0,,mirip,jenis/varietas/spesies,5.0,,True,mirip,5.0,similar_variety
+TKPI-USDA,TU-136,tkpi_0548,"Wortel, segar (Carrot, fresh)",170491,"Carrot juice, canned",berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,berbeda,bentuk/kondisi (segar/kering/tepung/kaleng),5.0,,True,berbeda,5.0,none

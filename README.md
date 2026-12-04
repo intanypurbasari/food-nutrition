@@ -209,6 +209,18 @@ Output (`data_processed/`):
 
 Kode: `scripts/entity_resolution_threeway.ipynb`, sebuah TF-IDF cosine matcher murni-numpy tanpa dependensi sklearn.
 
+### Validasi ahli gizi
+
+Sebanyak 247 pasangan kandidat dinilai secara terpisah oleh dua ahli gizi: 62 pasangan TKPI-MyFCD dan, untuk TKPI-USDA dan MyFCD-USDA, setiap tautan HIGH/MEDIUM terbaik. Formulirnya ada di `data_raw/expert_validation/penilai_A.xlsx` dan `penilai_B.xlsx`. Kelas penilaian mengikuti FAO/INFOODS (2012): identik, mirip, berbeda, atau tidak dapat dinilai. Kelas konsensus adalah kelas yang paling konservatif di antara kedua penilai. Kode: `scripts/apply_expert_validation.py` dan `src/integration/expert_validation.py`.
+
+- `expert_validation_pairs.csv`: kelas dari tiap penilai, kelas konsensus, dan aturan peminjaman untuk setiap pasangan.
+- `tkpi_myfcd_links_curated.csv`: kolom `match_level` berisi kelas konsensus, dan hanya pasangan `identik` yang dilebur. Label tim sebelumnya disimpan di kolom `match_level_team`.
+- Peminjaman nilai USDA (vitamin A dan 6 nutrien khusus USDA) hanya memakai tautan yang divalidasi ahli:
+  - `USDA_identical`: pasangan yang dinilai identik;
+  - `USDA_similar`: pasangan mirip yang perbedaannya hanya jenis/varietas/spesies.
+  - Tautan lainnya diisi oleh model.
+- `reports/expert_validation_report.md` memuat Cohen's κ, presisi pencocokan TF-IDF, dan perubahan peleburan. `reports/usda_nutrients_review.md` memuat sensitivitas aturan ketat (hanya identik).
+
 ## Tahap 2: Diagnosis Mekanisme Missing Data
 
 Output (`data_processed/`, `reports/`):

@@ -151,7 +151,7 @@ vitamin_a_mcg,mean,0,,
 vitamin_a_mcg,median,0,,
 vitamin_a_mcg,mice,0,,
 vitamin_a_mcg,missforest,0,,
-vitamin_a_mcg,original,1380,180.18291985507247,1097.073119919033
+vitamin_a_mcg,original,1380,187.30181376811595,1113.7433111724351
 vitamin_a_mcg,softimpute,0,,
 vitamin_b1_mg,crossdb,234,0.2900606837606837,0.34928748073567145
 vitamin_b1_mg,group_median,1380,0.32943833333333333,5.389778958661004
