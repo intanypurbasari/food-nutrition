@@ -14,9 +14,14 @@ Urutan sumber nilai (yang pertama tersedia dipakai)
                            nilai terukur pangan itu sendiri.
 2. derived_partly_imputed  Rumus yang sama; salah satu komponen terukur, yang lain
                            diambil dari hasil imputasi Tahap 3.
-3. USDA_direct_high        Tidak ada komponen terukur; pinjam "Vitamin A, RAE"
-                           (nutrient_id 1106) dari pangan USDA tertaut, skor >= 0,65.
-4. USDA_direct_medium      Sama, skor >= 0,40 (tinjau manual).
+3. USDA_identical          Tidak ada komponen terukur; pinjam "Vitamin A, RAE"
+                           (nutrient_id 1106) dari pangan USDA tertaut yang oleh
+                           kedua ahli gizi dinilai identik.
+4. USDA_similar            Sama, tautan dinilai mirip dengan perbedaan hanya
+                           jenis/varietas/spesies (data_processed/
+                           expert_validation_pairs.csv; aturan di
+                           src/integration/expert_validation.py). Tautan lain
+                           (mirip karena olah/bentuk/resep, berbeda) tidak dipakai.
                            Nilai pinjaman (3 dan 4) disetarakan kadar airnya
                            sesuai Pedoman TKPI (Kemenkes RI 2017, bagian 2.3):
                            bila selisih kadar air relatif > 10%, dihitung atas
@@ -37,7 +42,7 @@ Keluaran
   missing_nutrient_count dan completeness_score dihitung ulang.
 - vitamin_a_provenance.csv: asal nilai per pangan (sumber, tautan USDA, skor).
 - reports/vitamin_a_review.md: ringkasan dan daftar pangan yang nilai turunannya
-  sangat berbeda dari pangan USDA tertaut berskor HIGH (tinjau manual).
+  sangat berbeda dari pangan USDA yang dinilai identik oleh ahli (tinjau manual).
 
 Cara pakai
 ----------
@@ -57,6 +62,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.cleaning.normalizers import compute_completeness_score, compute_missing_nutrient_count
 from src.imputation.borrowing import moisture_adjustment
+from src.integration.expert_validation import SOURCE_LABEL, validated_links
 
 ROOT = Path(__file__).resolve().parents[1]
 USDA_DIR = ROOT / "usda-csv"
@@ -69,13 +75,13 @@ VITAMIN_A_RAE_NUTRIENT_ID = 1106  # "Vitamin A, RAE", satuan UG (mikrogram)
 WATER_NUTRIENT_ID = 1051
 TARGET_COLUMN = "vitamin_a_mcg"
 SOURCE_COLUMN = f"{TARGET_COLUMN}_source"
-# Beda nilai turunan vs USDA HIGH yang dianggap perlu ditinjau.
+# Beda nilai turunan vs USDA identik yang dianggap perlu ditinjau.
 REVIEW_RATIO = 10.0
 REVIEW_MIN_DIFF_MCG = 100.0
 
 SOURCES = {
-    "TKPI": {"enriched": PROCESSED / "tkpi_enriched.csv", "links": PROCESSED / "tkpi_usda_links.csv"},
-    "MyFCD": {"enriched": PROCESSED / "myfcd_enriched.csv", "links": PROCESSED / "myfcd_usda_links.csv"},
+    "TKPI": {"enriched": PROCESSED / "tkpi_enriched.csv", "links": PROCESSED / "tkpi_usda_links.csv", "sheet": "TKPI-USDA"},
+    "MyFCD": {"enriched": PROCESSED / "myfcd_enriched.csv", "links": PROCESSED / "myfcd_usda_links.csv", "sheet": "MyFCD-USDA"},
 }
 
 
@@ -97,8 +103,7 @@ def rae(retinol: float, beta_carotene: float) -> float:
 
 def resolve_source(config: dict, usda: pd.DataFrame, imputed: pd.DataFrame) -> pd.DataFrame:
     measured = pd.read_csv(config["enriched"], usecols=["food_id", "retinol_mcg", "beta_carotene_mcg"])
-    links = pd.read_csv(config["links"])
-    links = links[links["confidence"].isin(["HIGH", "MEDIUM"])].copy()
+    links = validated_links(pd.read_csv(config["links"]), config["sheet"])
     links["usda_rae"] = links["usda_fdc_id"].map(usda["usda_rae"])
     links["usda_water"] = links["usda_fdc_id"].map(usda["usda_water"])
     links = (
@@ -119,6 +124,7 @@ def resolve_source(config: dict, usda: pd.DataFrame, imputed: pd.DataFrame) -> p
             "usda_food_name": None if link is None else link["usda_food_name"],
             "similarity_score": None if link is None else float(link["similarity_score"]),
             "confidence": None if link is None else link["confidence"],
+            "expert_class": None if link is None else link["expert_class"],
             "usda_rae": None if link is None else float(link["usda_rae"]),
             "water_diff_pct": None,
             "moisture_factor": None,
@@ -136,7 +142,7 @@ def resolve_source(config: dict, usda: pd.DataFrame, imputed: pd.DataFrame) -> p
         elif link is not None:
             water = imputed.at[food_id, "water_g"] if food_id in imputed.index else float("nan")
             factor, diff, rule = moisture_adjustment(float(water), float(link["usda_water"]))
-            value, source = round(float(link["usda_rae"]) * factor, 4), f"USDA_direct_{link['confidence'].lower()}"
+            value, source = round(float(link["usda_rae"]) * factor, 4), SOURCE_LABEL[link["borrow_rule"]]
             record.update({"water_diff_pct": None if pd.isna(diff) else round(diff, 2), "moisture_factor": round(factor, 4), "moisture_rule": rule})
         elif pd.notna(imputed_retinol) and pd.notna(imputed_beta):
             value, source = rae(imputed_retinol, imputed_beta), "derived_imputed"
@@ -150,7 +156,7 @@ def resolve_source(config: dict, usda: pd.DataFrame, imputed: pd.DataFrame) -> p
 
 
 def needs_review(row: pd.Series) -> bool:
-    if row["confidence"] != "HIGH" or not str(row[SOURCE_COLUMN]).startswith("derived"):
+    if row["expert_class"] != "identik" or not str(row[SOURCE_COLUMN]).startswith("derived"):
         return False
     derived, usda = row[TARGET_COLUMN], row["usda_rae"]
     if pd.isna(derived) or pd.isna(usda) or abs(derived - usda) < REVIEW_MIN_DIFF_MCG:
@@ -173,7 +179,7 @@ def write_review(provenance: pd.DataFrame, repository: pd.DataFrame) -> None:
     else:
         lines.append(
             f"RAE turunan berbeda lebih dari {REVIEW_RATIO:g}x (dan lebih dari {REVIEW_MIN_DIFF_MCG:g} mcg) "
-            "dari pangan USDA tertaut berskor HIGH. Nilai turunan tetap dipakai."
+            "dari pangan USDA yang dinilai identik oleh ahli gizi. Nilai turunan tetap dipakai."
         )
         lines.append("")
         for row in flagged.itertuples(index=False):

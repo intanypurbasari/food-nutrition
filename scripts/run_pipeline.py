@@ -61,6 +61,7 @@ def main() -> int:
                 ("run_baseline_imputation", [python, "scripts/run_baseline_imputation.py"]),
                 ("run_missforest_imputation", [python, "scripts/run_missforest_imputation.py"]),
                 ("run_integration", [python, "scripts/run_integration.py"]),
+                ("apply_expert_validation", [python, "scripts/apply_expert_validation.py"]),
                 ("borrow_vitamin_a", [python, "scripts/borrow_vitamin_a.py"]),
                 ("fill_usda_nutrients", [python, "scripts/fill_usda_nutrients.py"]),
                 ("integrate_databases", [python, "scripts/integrate_databases.py"]),
